@@ -304,7 +304,7 @@ GEM
       ffi (~> 1.12)
       logger
     rubyzip (3.2.2)
-    rufo (0.18.1)
+    rufo (0.18.2)
     securerandom (0.4.1)
     selenium-webdriver (4.38.0)
       base64 (~> 0.2)
@@ -414,7 +414,7 @@ DEPENDENCIES
   rails (~> 8.1.1)
   rubocop (~> 1.81)
   rubocop-rails-omakase
-  rufo (~> 0.18.1)
+  rufo (~> 0.18.2)
   selenium-webdriver
   solid_cable
   solid_cache

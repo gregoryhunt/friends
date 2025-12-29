@@ -28,7 +28,7 @@ group :development do
   gem "web-console"
   gem "rubocop", "~> 1.81"
   gem "standard", "~> 1.52"
-  gem "rufo", "~> 0.18.1"
+  gem "rufo", "~> 0.18.2"
 end
 
 group :test do
